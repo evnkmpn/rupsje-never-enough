@@ -221,6 +221,9 @@ h1, h2, p{
 	align-content: center;
 	align-items: center;
 	flex-wrap: wrap;
+	padding-bottom:1rem;
+	margin-bottom:2.5vw;
+	border-bottom:1px solid black;
 }
 
 .extension-review{
